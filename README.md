@@ -42,9 +42,5 @@ A lightweight NLP FAQ chatbot built with Python, NLTK, Scikit-learn, FastAPI, an
    python chatbot.py
    ```
 
-## Deploy on Streamlit Community Cloud
-
-1. Push this project to GitHub.
-2. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) and select **Create app**.
-3. Choose this repository, the `main` branch, and `streamlit_app.py` as the app file.
-4. Select **Deploy**. Community Cloud installs the packages from `requirements.txt`.
+## Prototype link:
+https://swapniildhodii-codealpha-chatbot-streamlit-app-e4yjkb.streamlit.app/
