@@ -1,12 +1,13 @@
 # CodeAlpha FAQ Chatbot
 
-A lightweight NLP FAQ Chatbot built with Python, NLTK, Scikit-learn, and FastAPI.
+A lightweight NLP FAQ chatbot built with Python, NLTK, Scikit-learn, FastAPI, and Streamlit.
 
 ## Project Structure
 
 - `faqs.json` — Collected FAQ questions, keywords, and answers.
 - `chatbot.py` — NLTK text preprocessing and TF-IDF cosine similarity matcher (also runs in CLI).
 - `app.py` — Lightweight FastAPI backend serving the chat endpoint and UI.
+- `streamlit_app.py` — Streamlit chat app for local use and Streamlit Community Cloud.
 - `static/index.html` — Simple, responsive chat interface.
 - `requirements.txt` — Python dependencies.
 
@@ -24,13 +25,26 @@ A lightweight NLP FAQ Chatbot built with Python, NLTK, Scikit-learn, and FastAPI
    pip install -r requirements.txt
    ```
 
-2. Run the web chat UI:
+2. Run the Streamlit chat app:
+   ```bash
+   streamlit run streamlit_app.py
+   ```
+   Streamlit prints a local URL to open in your browser.
+
+3. Or run the FastAPI web chat UI:
    ```bash
    python app.py
    ```
    Open `http://127.0.0.1:8000` in your browser.
 
-3. Or run directly in the terminal (CLI mode):
+4. Or run directly in the terminal (CLI mode):
    ```bash
    python chatbot.py
    ```
+
+## Deploy on Streamlit Community Cloud
+
+1. Push this project to GitHub.
+2. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) and select **Create app**.
+3. Choose this repository, the `main` branch, and `streamlit_app.py` as the app file.
+4. Select **Deploy**. Community Cloud installs the packages from `requirements.txt`.
